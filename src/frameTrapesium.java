@@ -20,6 +20,7 @@ public class frameTrapesium extends javax.swing.JFrame {
     }
     void reset(){
         tSisiatas.setText(null);
+        tSisibawah.setText(null);
         tTinggi.setText(null);
         tLuas.setText(null);
     }

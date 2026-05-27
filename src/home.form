@@ -44,7 +44,7 @@
                           <Component id="btnLingkaran" alignment="0" max="32767" attributes="0"/>
                           <Component id="btnJajarGenjang" alignment="0" max="32767" attributes="0"/>
                           <Component id="btnTrapesium" max="32767" attributes="0"/>
-                          <Component id="btnKerucut" max="32767" attributes="0"/>
+                          <Component id="btnLayangLayang" max="32767" attributes="0"/>
                       </Group>
                       <EmptySpace min="0" pref="143" max="32767" attributes="0"/>
                   </Group>
@@ -69,7 +69,7 @@
               <EmptySpace type="separate" max="-2" attributes="0"/>
               <Component id="btnTrapesium" min="-2" max="-2" attributes="0"/>
               <EmptySpace type="separate" max="-2" attributes="0"/>
-              <Component id="btnKerucut" min="-2" max="-2" attributes="0"/>
+              <Component id="btnLayangLayang" min="-2" max="-2" attributes="0"/>
               <EmptySpace pref="32" max="32767" attributes="0"/>
               <Component id="btnExit" min="-2" max="-2" attributes="0"/>
               <EmptySpace max="-2" attributes="0"/>
@@ -135,12 +135,12 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnTrapesiumActionPerformed"/>
       </Events>
     </Component>
-    <Component class="javax.swing.JButton" name="btnKerucut">
+    <Component class="javax.swing.JButton" name="btnLayangLayang">
       <Properties>
         <Property name="text" type="java.lang.String" value="Layang Layang"/>
       </Properties>
       <Events>
-        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnKerucutActionPerformed"/>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnLayangLayangActionPerformed"/>
       </Events>
     </Component>
   </SubComponents>

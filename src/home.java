@@ -34,7 +34,7 @@ public class home extends javax.swing.JFrame {
         btnExit = new javax.swing.JButton();
         btnJajarGenjang = new javax.swing.JButton();
         btnTrapesium = new javax.swing.JButton();
-        btnKerucut = new javax.swing.JButton();
+        btnLayangLayang = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("beranda");
@@ -61,8 +61,8 @@ public class home extends javax.swing.JFrame {
         btnTrapesium.setText("Trapesium");
         btnTrapesium.addActionListener(this::btnTrapesiumActionPerformed);
 
-        btnKerucut.setText("Layang Layang");
-        btnKerucut.addActionListener(this::btnKerucutActionPerformed);
+        btnLayangLayang.setText("Layang Layang");
+        btnLayangLayang.addActionListener(this::btnLayangLayangActionPerformed);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -85,7 +85,7 @@ public class home extends javax.swing.JFrame {
                             .addComponent(btnLingkaran, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(btnJajarGenjang, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(btnTrapesium, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                            .addComponent(btnKerucut, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                            .addComponent(btnLayangLayang, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                         .addGap(0, 143, Short.MAX_VALUE)))
                 .addContainerGap())
         );
@@ -105,7 +105,7 @@ public class home extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addComponent(btnTrapesium)
                 .addGap(18, 18, 18)
-                .addComponent(btnKerucut)
+                .addComponent(btnLayangLayang)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 32, Short.MAX_VALUE)
                 .addComponent(btnExit)
                 .addContainerGap())
@@ -156,11 +156,11 @@ public class home extends javax.swing.JFrame {
         dispose();
     }//GEN-LAST:event_btnTrapesiumActionPerformed
 
-    private void btnKerucutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnKerucutActionPerformed
+    private void btnLayangLayangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLayangLayangActionPerformed
         // TODO add your handling code here:
         new frameLayangLayang().setVisible(true);
         dispose();
-    }//GEN-LAST:event_btnKerucutActionPerformed
+    }//GEN-LAST:event_btnLayangLayangActionPerformed
 
     /**
      * @param args the command line arguments
@@ -190,7 +190,7 @@ public class home extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnExit;
     private javax.swing.JButton btnJajarGenjang;
-    private javax.swing.JButton btnKerucut;
+    private javax.swing.JButton btnLayangLayang;
     private javax.swing.JButton btnLingkaran;
     private javax.swing.JButton btnPersegPanjang;
     private javax.swing.JButton btnSegitiga;
